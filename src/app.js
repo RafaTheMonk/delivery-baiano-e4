@@ -1,9 +1,10 @@
 import express from "express";
 import path from "node:path";
+import rotasSaude from "./rotas/saude.js";
 import rotasProdutos from "./rotas/produtos.js";
 import rotasPedidos from "./rotas/pedidos.js";
 import { ErroValidacao, ErroNaoEncontrado } from "./erros.js";
-import { auditar } from "./middlewares/auditar.js"; // <-- 1. Adicionar o import aqui
+import { auditar } from "./middlewares/auditar.js";
 
 const app = express();
 
@@ -11,12 +12,11 @@ app.use((req, res, next) => {
   console.log(`${req.method} ${req.url}`);
   next();
 });
-
-// 1b. A auditoria: anota quem acessou conta, pedidos e relatórios
-app.use(auditar); // <-- 2. Adicionar o middleware aqui entre o log e o express.json()
+app.use(auditar);
 
 app.use(express.json());
 app.use(express.static(path.join(import.meta.dirname, "public")));
+app.use(rotasSaude);
 app.use(rotasProdutos);
 app.use(rotasPedidos);
 app.post("/pedidos", (req, res) => {

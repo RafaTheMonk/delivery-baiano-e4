@@ -1,3 +1,12 @@
+## v1.1.0 - 12/12/2026
+
+### Adicionado
+- GET /saude: a versão no ar e se o banco responde (teste de fumaça)
+- npm run backup e npm run restaurar: cópia do banco e teste de restauração
+
+### Alterado
+- backups/ fora do Git e da imagem do Docker (LGPD)
+
 # Changelog
 
 ## v1.0.0
