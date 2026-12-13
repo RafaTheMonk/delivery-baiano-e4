@@ -1,23 +1,22 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-feat/cardapio-base
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Delivery Baiano - Cardápio</title>
+  <title>Delivery Baiano</title>
   <link rel="stylesheet" href="css/estilo.css">
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🍽️</text></svg>">
 </head>
 <body>
-  <header id="topo">
+  <header>
     <h1>Delivery Baiano</h1>
-    <p>Uma frase sobre o delivery.</p>
-    <nav>
+    <p>Comida feita no dia, entregue na sua casa.</p>
+    <nav aria-label="Navegação principal">
       <ul>
         <li><a href="#cardapio">Cardápio</a></li>
         <li><a href="#como-pedir">Como pedir</a></li>
         <li><a href="pedido.html">Fazer pedido</a></li>
-        <li><a href="#">Acompanhar pedido</a></li>
+        <li><a href="privacidade.html">Privacidade</a></li>
       </ul>
     </nav>
   </header>
@@ -25,98 +24,35 @@ feat/cardapio-base
   <main>
     <section id="cardapio">
       <h2>Cardápio</h2>
-      <!-- pratos: integrante 2 -->
+      <ul id="cardapio-api">
+        <li>
+          <h3>Acarajé</h3>
+          <p>Bolinho de feijão-fradinho frito no dendê, com vatapá e camarão.</p>
+          <p><strong>R$ 12,00</strong></p>
+        </li>
+        <li>
+          <h3>Abará</h3>
+          <p>Massa de feijão-fradinho cozida na folha de bananeira.</p>
+          <p><strong>R$ 10,00</strong></p>
+        </li>
+        <li>
+          <h3>Moqueca de peixe</h3>
+          <p>Peixe no leite de coco e dendê, com arroz e pirão.</p>
+          <p><strong>R$ 42,00</strong></p>
+        </li>
+      </ul>
     </section>
 
     <section id="como-pedir">
       <h2>Como pedir</h2>
-      <!-- passos e regras: integrante 3 -->
+      <p>Escolha os pratos e finalize o pedido pela página de pedidos ou acompanhe as políticas em privacidade.</p>
     </section>
-  
-<section id="cardapio">
-  <h2>Cardápio</h2>
-  <ul id="cardapio-api"></ul>
-</section>
-</main>
+  </main>
 
   <footer>
-    <p>Pedidos das 11h às 22h. Entregamos no Rio Vermelho, na Barra, na Pituba e em Itapuã.</p>
-    <p><a href="#topo">Voltar ao topo</a></p>
+    <p>Delivery Baiano — atendimento local</p>
   </footer>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Cardápio da Dona Ju</title>
-</head>
-<body>
 
-<header id="topo">
-<h1>Cardápio da Dona Ju</h1>
-<p>Comida baiana <strong>feita no dia</strong>, entregue na sua casa.</p>
-<nav>
-<ul>
-<li><a href="#cardapio">Cardápio</a></li>
-<li><a href="#como-pedir">Como pedir</a></li>
-<li><a href="pedido.html">Fazer pedido</a></li>
-<li><a href="#">Acompanhar pedido</a></li>
-</ul>
-</nav>
-</header>
-
-<main>
-<section id="cardapio">
-<h2>Cardápio</h2>
-<ul>
-<li>
-<h3>Acarajé</h3>
-<p>Bolinho de feijão-fradinho frito no dendê, com vatapá, caruru e camarão.</p>
-<p><strong>R$ 12,00</strong></p>
-</li>
-<li>
-<h3>Abará</h3>
-<p>Massa de feijão-fradinho cozida na folha de bananeira.</p>
-<p><strong>R$ 10,00</strong></p>
-</li>
-<li>
-<h3>Moqueca de peixe</h3>
-<p>Peixe no leite de coco e dendê, com arroz e pirão.</p>
-<p><strong>R$ 42,00</strong></p>
-</li>
-<li>
-<h3>Bobó de camarão</h3>
-<p>Creme de aipim com camarão e leite de coco, com arroz.</p>
-<p><strong>R$ 38,00</strong></p>
-</li>
-<li>
-<h3>Vatapá</h3>
-<p>Creme de pão, amendoim, castanha e camarão seco, com arroz.</p>
-<p><strong>R$ 15,00</strong></p>
-</li>
-<li>
-<h3>Cocada</h3>
-<p>Doce de coco queimado. A sobremesa da casa.</p>
-<p><strong>R$ 6,00</strong></p>
-</li>
-</ul>
-</section>
-
-<section id="como-pedir">
-<h2>Como pedir</h2>
-<ol>
-<li>Escolha os pratos no cardápio.</li>
-<li>Clique em <em>Fazer pedido</em> e preencha os seus dados.</li>
-<li>Pague na entrega, em dinheiro ou Pix.</li>
-</ol>
-<p>Pedido mínimo de <strong>R$ 30,00</strong>. Na primeira compra, use o cupom <strong>PRIMEIRA10</strong> e ganhe 10% de desconto.</p>
-</section>
-</main>
-
-<footer>
-<p>Pedidos das 11h às 22h. Entregamos no Rio Vermelho, na Barra, na Pituba e em Itapuã.</p>
-<p>Dona Ju fica em <a href="https://pt.wikipedia.org/wiki/Salvador">Salvador, Bahia</a>.</p>
-<p><a href="#topo">Voltar ao topo</a></p>
-</footer>
-
-main
   <script src="js/cardapio.js"></script>
 </body>
 </html>
