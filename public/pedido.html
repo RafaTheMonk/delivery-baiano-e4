@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fazer pedido — Delivery Baiano</title>
+  <link rel="stylesheet" href="css/estilo.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🍽️</text></svg>">
+</head>
+<body>
+  <header>
+    <h1>Fazer pedido</h1>
+    <p>Escolha seus itens e preencha os dados de entrega.</p>
+    <nav aria-label="Navegação principal">
+      <ul>
+        <li><a href="index.html">Cardápio</a></li>
+        <li><a href="index.html#como-pedir">Como pedir</a></li>
+        <li><a href="privacidade.html">Privacidade</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <form id="form-pedido">
+      <fieldset>
+        <legend>Seus dados</legend>
+        <label for="nome">Nome</label>
+        <input id="nome" name="nome" type="text" required>
+
+        <label for="telefone">Telefone com DDD</label>
+        <input id="telefone" name="telefone" type="tel" required>
+      </fieldset>
+
+      <fieldset>
+        <legend>Entrega</legend>
+        <label for="bairro">Bairro</label>
+        <select id="bairro" name="bairro">
+          <option value="Rio Vermelho">Rio Vermelho</option>
+          <option value="Barra">Barra</option>
+          <option value="Pituba">Pituba</option>
+          <option value="Itapuã">Itapuã</option>
+        </select>
+
+        <label for="endereco">Endereço (rua, número e complemento)</label>
+        <textarea id="endereco" name="endereco" rows="3" required></textarea>
+      </fieldset>
+
+      <fieldset>
+        <legend>Quantidade</legend>
+        <label for="quantidade">Quantidade de itens</label>
+        <input id="quantidade" name="quantidade" type="number" min="1" value="1">
+      </fieldset>
+
+      <button type="submit">Enviar pedido</button>
+    </form>
+  </main>
+
+  <footer>
+    <p>Delivery Baiano — atendimento local</p>
+  </footer>
+</body>
+</html>
