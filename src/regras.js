@@ -43,5 +43,14 @@ function validarPedido(subtotal, taxa, hora) {
     }
     return "Aprovado";
 }
-
-export { calcularSubtotal, calcularTaxa, calcularTaxaEntrega, validarPedido };
+function calcularDesconto(subtotal) {
+  return 0;
+}
+export {
+  PEDIDO_MINIMO,
+  calcularSubtotal,
+  calcularTaxa,
+  calcularTaxaEntrega,
+  validarPedido,
+  calcularDesconto
+};

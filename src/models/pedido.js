@@ -65,7 +65,7 @@ export default class Pedido {
   }
 
   calcularTotal() {
-    return this.calcularSubtotal();
+    return this.total();
   }
 
   paraObjeto() {
@@ -78,7 +78,7 @@ export default class Pedido {
         qtd: item.quantidade || item.qtd || 1,
         precoUnitario: item.precoUnitario || item.produto?.preco || item.preco || 0,
       })),
-      total: this.calcularSubtotal(),
+      total: this.total(),
     };
   }
 }

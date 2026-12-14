@@ -9,7 +9,7 @@ const STATUS = ["recebido", "em preparo", "saiu para entrega", "entregue", "canc
 function produtoDoCardapio(id) {
   const dados = buscarProduto(Number(id));
   if (!dados) {
-    throw new ErroValidacao(`prato ${id} nÃ£o existe`);
+    throw new ErroValidacao(`prato ${id} não existe`);
   }
   return new Produto(dados.id, dados.nome, dados.preco, dados.estoque, dados.ativo);
 }
@@ -22,12 +22,18 @@ export async function criarPedido({ cliente, bairro, hora, itens }, usuario) {
     throw new ErroValidacao("o pedido precisa de pelo menos um item");
   }
   const pedido = new Pedido(bairro, hora);
-  for (const item of itens) {
-    pedido.adicionarItem(produtoDoCardapio(item.id), item.qtd);
+  try {
+    for (const item of itens) {
+      pedido.adicionarItem(produtoDoCardapio(item.id), item.qtd);
+    }
+    pedido.validar();
+    return repositorio.salvar({ cliente, usuarioId: usuario.id, ...pedido.paraObjeto() });
+  } catch (erro) {
+    if (erro instanceof ErroValidacao) throw erro;
+    throw new ErroValidacao(erro.message);
   }
   return repositorio.salvar({ cliente, usuarioId: usuario.id, ...pedido.paraObjeto() });
 }
-
 export async function buscarPedido(id, usuario) {
   const pedido = await repositorio.buscarPorId(id);
   if (!pedido) {
