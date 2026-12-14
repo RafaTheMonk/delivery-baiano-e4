@@ -24,16 +24,6 @@ app.use(rotasProdutos);
 app.use(rotasPedidos);
 app.use(rotasAuth);
 app.use(rotasRelatorios);
-app.post("/pedidos", (req, res) => {
-  const novoPedido = {
-    id: Date.now(),
-    ...req.body,
-    status: "criado"
-  };
-
-  return res.status(201).json(novoPedido);
-});
-
 app.use((req, res) => {
   res.status(404).json({ erro: `rota não encontrada: ${req.method} ${req.url}` });
 });
