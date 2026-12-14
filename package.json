@@ -1,6 +1,6 @@
 {
   "name": "delivery-baiano-e4",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "Projeto de lógica e back-end com JavaScript das aulas",
   "main": "src/demo-pedido.js",
   "type": "module",

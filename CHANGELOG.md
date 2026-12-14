@@ -1,3 +1,14 @@
+## v1.1.1 - 14/12/2026
+
+### Corrigido
+- A API não subia no Docker: os imports de `src/services/pedidoService.js` e `src/pedido-agora.js` pediam `Produto.js` e `Pedido.js`, mas os arquivos são `produto.js` e `pedido.js` (o Linux do container diferencia maiúscula de minúscula)
+- `src/app.js` importava e registrava o `rotasSaude` duas vezes, o que é erro de sintaxe
+- As rotas de login, cadastro, conta (`/auth/...`) e do relatório CSV não estavam registradas no `src/app.js` e respondiam 404
+- A página não abria: o `express.static` procurava `public/` dentro de `src/`
+
+### Removido
+- O `app.post("/pedidos")` de teste no `src/app.js`, que sobrou de uma aula anterior
+
 ## v1.1.0 - 12/12/2026
 
 ### Adicionado
