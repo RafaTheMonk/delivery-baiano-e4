@@ -1,5 +1,5 @@
-﻿import Produto from "../models/Produto.js";
-import Pedido from "../models/Pedido.js";
+﻿import Produto from "../models/produto.js";
+import Pedido from "../models/pedido.js";
 import { buscarProduto } from "../dados/cardapio.js";
 import { ErroValidacao, ErroNaoEncontrado, ErroSemPermissao } from "../erros.js";
 import * as repositorio from "../repositories/pedidoPgRepository.js";
