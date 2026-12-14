@@ -1,6 +1,6 @@
 // src/pedido-agora.js
-import Produto from "./models/Produto.js";
-import Pedido from "./models/Pedido.js";
+import Produto from "./models/produto.js";
+import Pedido from "./models/pedido.js";
 import { horaAgora, formatarData } from "./relogio.js";
 
 const reais = new Intl.NumberFormat("pt-BR", { style: "currency", currency: "BRL" });
