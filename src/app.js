@@ -3,7 +3,6 @@ import path from "node:path";
 import rotasSaude from "./rotas/saude.js";
 import rotasProdutos from "./rotas/produtos.js";
 import rotasPedidos from "./rotas/pedidos.js";
-import rotasSaude from "./rotas/saude.js";
 import { ErroValidacao, ErroNaoEncontrado } from "./erros.js";
 import { auditar } from "./middlewares/auditar.js";
 
@@ -20,7 +19,6 @@ app.use(express.static(path.join(import.meta.dirname, "public")));
 app.use(rotasSaude);
 app.use(rotasProdutos);
 app.use(rotasPedidos);
-app.use(rotasSaude);
 app.post("/pedidos", (req, res) => {
   const novoPedido = {
     id: Date.now(),
