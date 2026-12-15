@@ -39,16 +39,16 @@ for (let i = 0; i < cenarios.length; i++) {
   switch (cenario.bairro) {
     case "Barra":
       taxaEntrega = 300; // R$ 3,00
-      break;
+    break;
     case "Pituba":
       taxaEntrega = 500; // R$ 5,00
-      break;
+    break;
     case "Itapuã":
       taxaEntrega = 700; // R$ 7,00
-      break;
+    break;
     case "Rio Vermelho":
       taxaEntrega = 400; // R$ 4,00
-      break;
+    break;
     default:
       taxaEntrega = 600; // R$ 6,00 (outros bairros)
   }

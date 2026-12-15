@@ -1,4 +1,4 @@
-﻿import Produto from "../models/produto.js";
+import Produto from "../models/produto.js";
 import Pedido from "../models/pedido.js";
 import { buscarProduto } from "../dados/cardapio.js";
 import { ErroValidacao, ErroNaoEncontrado, ErroSemPermissao } from "../erros.js";

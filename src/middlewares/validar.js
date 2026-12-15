@@ -1,4 +1,4 @@
-﻿import { ErroValidacao, ErroNaoAutenticado } from "../erros.js";
+import { ErroValidacao, ErroNaoAutenticado } from "../erros.js";
 
 const NOME = /^[\p{L} '.-]{2,80}$/u;
 const EMAIL = /^[\w.+-]{1,64}@[\w-]+(\.[\w-]+)+$/;

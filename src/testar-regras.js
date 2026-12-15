@@ -23,24 +23,24 @@ console.assert(regras.calcularTaxa("Lua") === 0, "bairro fora da área não tem 
 
 // 3. Teste de Validação do Pedido
 console.assert(
-    regras.validarPedido(3000, 0, 12) === "Recusado: bairro não atendido.",
-    "deve recusar bairro não atendido"
+  regras.validarPedido(3000, 0, 12) === "Recusado: bairro não atendido.",
+  "deve recusar bairro não atendido"
 );
 console.assert(
-    regras.validarPedido(3000, 500, 10) === "Recusado: pedidos só das 11h às 22h.",
-    "deve recusar pedido antes das 11h"
+  regras.validarPedido(3000, 500, 10) === "Recusado: pedidos só das 11h às 22h.",
+  "deve recusar pedido antes das 11h"
 );
 console.assert(
-    regras.validarPedido(3000, 500, 22) === "Recusado: pedidos só das 11h às 22h.",
-    "deve recusar pedido a partir das 22h"
+  regras.validarPedido(3000, 500, 22) === "Recusado: pedidos só das 11h às 22h.",
+  "deve recusar pedido a partir das 22h"
 );
 console.assert(
-    regras.validarPedido(2000, 500, 14) === "Recusado: faltam R$ 10.00 para o valor mínimo.",
-    "deve recusar pedido abaixo de R$ 30,00"
+  regras.validarPedido(2000, 500, 14) === "Recusado: faltam R$ 10.00 para o valor mínimo.",
+  "deve recusar pedido abaixo de R$ 30,00"
 );
 console.assert(
-    regras.validarPedido(3000, 500, 14) === "Aprovado",
-    "deve aprovar pedido dentro das regras"
+  regras.validarPedido(3000, 500, 14) === "Aprovado",
+  "deve aprovar pedido dentro das regras"
 );
 
 console.log("Fim. Se nenhum Assertion failed apareceu acima, tudo passou.");

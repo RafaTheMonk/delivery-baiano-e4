@@ -1,4 +1,4 @@
-﻿import bcrypt from "bcryptjs";
+import bcrypt from "bcryptjs";
 import jwt from "jsonwebtoken";
 import * as repositorio from "../repositories/usuarioPgRepository.js";
 import * as pedidoRepositorio from "../repositories/pedidoArquivoRepository.js";

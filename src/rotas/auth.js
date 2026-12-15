@@ -1,4 +1,4 @@
-﻿import { Router } from "express";
+import { Router } from "express";
 import * as authController from "../controllers/authController.js";
 import { autenticar } from "../middlewares/autenticar.js";
 import { autorizar } from "../middlewares/autorizar.js";

@@ -1,4 +1,4 @@
-﻿import * as servico from "../services/authService.js";
+import * as servico from "../services/authService.js";
 
 export async function cadastrar(req, res) {
   const usuario = await servico.cadastrar(req.body ?? {});
