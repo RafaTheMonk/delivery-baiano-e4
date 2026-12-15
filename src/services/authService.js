@@ -3,12 +3,11 @@ import jwt from "jsonwebtoken";
 import * as repositorio from "../repositories/usuarioPgRepository.js";
 import * as pedidoRepositorio from "../repositories/pedidoArquivoRepository.js";
 import { ErroValidacao, ErroNaoAutenticado } from "../erros.js";
+import { SEGREDO_JWT, VALIDADE_TOKEN } from "../config/auth.js";
 
 const CUSTO = 10;
 const PERFIS = ["cliente", "cozinha", "admin"];
 const VERSAO_AVISO = "2026-12-04";
-const SEGREDO = process.env.JWT_SECRET || "segredo_padrao";
-const VALIDADE = process.env.JWT_EXPIRES_IN || "2h";
 
 function semSenha({ senhaHash, ...usuario }) {
   return usuario;
@@ -56,8 +55,8 @@ export async function entrar({ email, senha }) {
     throw new ErroNaoAutenticado("e-mail ou senha inválidos");
   }
 
-  const token = jwt.sign({ id: usuario.id, perfil: usuario.perfil }, SEGREDO, {
-    expiresIn: VALIDADE,
+  const token = jwt.sign({ id: usuario.id, perfil: usuario.perfil }, SEGREDO_JWT, {
+    expiresIn: VALIDADE_TOKEN,
   });
 
   return { token };
